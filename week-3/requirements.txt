@@ -1,0 +1,1 @@
+pytest>=8.0\npytest-playwright>=0.5\npytest-html>=4.1\n
